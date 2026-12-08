@@ -1,0 +1,17 @@
+\\edu.local\public\studenthomes\25301127\Desktop\CalculatorFull\calculator\calculator\bin\Debug\net6.0-windows\calculator.exe
+\\edu.local\public\studenthomes\25301127\Desktop\CalculatorFull\calculator\calculator\bin\Debug\net6.0-windows\calculator.deps.json
+\\edu.local\public\studenthomes\25301127\Desktop\CalculatorFull\calculator\calculator\bin\Debug\net6.0-windows\calculator.runtimeconfig.json
+\\edu.local\public\studenthomes\25301127\Desktop\CalculatorFull\calculator\calculator\bin\Debug\net6.0-windows\calculator.dll
+\\edu.local\public\studenthomes\25301127\Desktop\CalculatorFull\calculator\calculator\bin\Debug\net6.0-windows\calculator.pdb
+\\edu.local\public\studenthomes\25301127\Desktop\CalculatorFull\calculator\calculator\obj\Debug\net6.0-windows\calculator.csproj.AssemblyReference.cache
+\\edu.local\public\studenthomes\25301127\Desktop\CalculatorFull\calculator\calculator\obj\Debug\net6.0-windows\calculator.calculator.resources
+\\edu.local\public\studenthomes\25301127\Desktop\CalculatorFull\calculator\calculator\obj\Debug\net6.0-windows\calculator.csproj.GenerateResource.cache
+\\edu.local\public\studenthomes\25301127\Desktop\CalculatorFull\calculator\calculator\obj\Debug\net6.0-windows\calculator.GeneratedMSBuildEditorConfig.editorconfig
+\\edu.local\public\studenthomes\25301127\Desktop\CalculatorFull\calculator\calculator\obj\Debug\net6.0-windows\calculator.AssemblyInfoInputs.cache
+\\edu.local\public\studenthomes\25301127\Desktop\CalculatorFull\calculator\calculator\obj\Debug\net6.0-windows\calculator.AssemblyInfo.cs
+\\edu.local\public\studenthomes\25301127\Desktop\CalculatorFull\calculator\calculator\obj\Debug\net6.0-windows\calculator.csproj.CoreCompileInputs.cache
+\\edu.local\public\studenthomes\25301127\Desktop\CalculatorFull\calculator\calculator\obj\Debug\net6.0-windows\calculator.dll
+\\edu.local\public\studenthomes\25301127\Desktop\CalculatorFull\calculator\calculator\obj\Debug\net6.0-windows\refint\calculator.dll
+\\edu.local\public\studenthomes\25301127\Desktop\CalculatorFull\calculator\calculator\obj\Debug\net6.0-windows\calculator.pdb
+\\edu.local\public\studenthomes\25301127\Desktop\CalculatorFull\calculator\calculator\obj\Debug\net6.0-windows\calculator.genruntimeconfig.cache
+\\edu.local\public\studenthomes\25301127\Desktop\CalculatorFull\calculator\calculator\obj\Debug\net6.0-windows\ref\calculator.dll
